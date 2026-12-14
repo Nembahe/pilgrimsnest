@@ -96,11 +96,13 @@ function initLyrics() {
       </form>
     </div>
     <div class="lyrics-body" role="region" aria-label="Song lyrics" tabindex="0"></div>
+    <div class="lyrics-status sr-only" role="status"></div>
   `;
   document.body.appendChild(dialog);
 
   const titleEl = dialog.querySelector('.lyrics-title');
   const bodyEl = dialog.querySelector('.lyrics-body');
+  const statusEl = dialog.querySelector('.lyrics-status');
   const lyricsCache = new Map();
   let requestSeq = 0;
   let activeController = null;
@@ -145,11 +147,13 @@ function initLyrics() {
       activeController = null;
     }
     const seq = ++requestSeq;
+    statusEl.textContent = '';
 
     if (lyricsCache.has(path)) {
       bodyEl.textContent = lyricsCache.get(path);
       if (!dialog.open) dialog.showModal();
       bodyEl.scrollTop = 0;
+      statusEl.textContent = 'Lyrics loaded';
       return;
     }
 
@@ -172,6 +176,7 @@ function initLyrics() {
         activeController = null;
         bodyEl.textContent = trimmed;
         bodyEl.scrollTop = 0;
+        statusEl.textContent = 'Lyrics loaded';
       })
       .catch((err) => {
         if (err && err.name === 'AbortError') return;
@@ -179,6 +184,7 @@ function initLyrics() {
         activeController = null;
         console.error('Could not load lyrics:', err);
         bodyEl.textContent = 'The lyrics could not be loaded. Close this and try again.';
+        statusEl.textContent = bodyEl.textContent;
       });
   }
 
