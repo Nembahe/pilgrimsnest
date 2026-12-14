@@ -399,7 +399,7 @@ assert.notEqual(baseSig,updatedSig);
         flm=parse_jsonld('films.html')
         self.assertEqual(flm['@context'],'https://schema.org')
         self.assertEqual(flm['@type'],'CollectionPage')
-        self.assertEqual(flm['mainEntity']['numberOfItems'],227)
+        self.assertEqual(flm['mainEntity']['numberOfItems'],228)
 
     def test_social_cards_favicons_and_italic_font(self):
         og=(root/'assets/og-card.jpg').read_bytes()
