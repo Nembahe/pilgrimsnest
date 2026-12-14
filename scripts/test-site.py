@@ -3,6 +3,21 @@ from pathlib import Path
 import datetime, hashlib, json, os, re, shutil, struct, sys, tempfile, unittest, subprocess
 
 root=Path(__file__).resolve().parents[1]
+def image_size(path):
+    data=path.read_bytes()
+    if data[:8]==b'\x89PNG\r\n\x1a\n':
+        return struct.unpack('>II',data[16:24])
+    if data[:4]==b'RIFF' and data[8:12]==b'WEBP':
+        chunk=data[12:16]
+        if chunk==b'VP8X':
+            return int.from_bytes(data[24:27],'little')+1,int.from_bytes(data[27:30],'little')+1
+        if chunk==b'VP8 ':
+            w,h=struct.unpack('<HH',data[26:30])
+            return w&0x3fff,h&0x3fff
+        if chunk==b'VP8L':
+            bits=int.from_bytes(data[21:25],'little')
+            return (bits&0x3fff)+1,((bits>>14)&0x3fff)+1
+    return None
 class Links(HTMLParser):
     def __init__(self, text):
         super().__init__(); self.links=[]; self.tags=[]; self.feed(text)
@@ -70,7 +85,7 @@ vm.createContext(context);vm.runInContext(fs.readFileSync(process.argv[1],'utf8'
         tags=Links((root/'films.html').read_text(encoding='utf-8')).tags
         images=[attrs for tag,attrs in tags if tag=='img' and attrs.get('class')=='film-still-image']
         self.assertEqual(len(images),len(videos))
-        hashes=set()
+        hashes=set();variants=set()
         for index,(video,image) in enumerate(zip(videos,images,strict=True)):
             still=video['still'];source=still['source']
             self.assertEqual(still['src'],f"assets/film-stills/{video['id']}.webp")
@@ -87,6 +102,24 @@ vm.createContext(context);vm.runInContext(fs.readFileSync(process.argv[1],'utf8'
             self.assertEqual(data[:4],b'RIFF');self.assertEqual(data[8:12],b'WEBP')
             digest=hashlib.sha256(data).hexdigest()
             self.assertEqual(digest,still['sha256']);hashes.add(digest)
+            if 'variant' in still:
+                variant=still['variant'];variants.add(video['id']+'.webp')
+                self.assertEqual(variant['src'],f"assets/film-stills-640/{video['id']}.webp")
+                asset=root/variant['src'];self.assertTrue(asset.is_file())
+                self.assertEqual(hashlib.sha256(asset.read_bytes()).hexdigest(),variant['sha256'])
+                for key in ['width','height']:self.assertIs(type(variant[key]),int)
+                dims=(variant['width'],variant['height'])
+                self.assertEqual(image_size(asset),dims)
+                self.assertGreater(min(dims),0);self.assertLessEqual(max(dims),640)
+                original_dims=image_size(root/still['src'])
+                self.assertEqual(original_dims,(still['width'],still['height']))
+                self.assertGreater(max(original_dims),640)
+                self.assertEqual(image.get('srcset'),f"{variant['src']} {variant['width']}w, {still['src']} {still['width']}w")
+                self.assertTrue(image.get('sizes','').strip())
+            else:
+                self.assertNotIn('srcset',image)
+        variant_dir=root/'assets/film-stills-640'
+        self.assertEqual({p.name for p in variant_dir.iterdir()} if variant_dir.exists() else set(),variants)
         self.assertEqual(len(hashes),len(videos),'No placeholder reuse')
         self.assertEqual({p.name for p in (root/'assets/film-stills').iterdir()},{v['id']+'.webp' for v in videos})
     def test_gallery_build_validation(self):
@@ -96,6 +129,7 @@ vm.createContext(context);vm.runInContext(fs.readFileSync(process.argv[1],'utf8'
                 (copy/name).parent.mkdir(parents=True,exist_ok=True)
                 shutil.copy2(root/name,copy/name)
             shutil.copytree(root/'assets/film-stills',copy/'assets/film-stills')
+            if (root/'assets/film-stills-640').exists():shutil.copytree(root/'assets/film-stills-640',copy/'assets/film-stills-640')
             before=(copy/'films.html').read_bytes()
             result=subprocess.run([sys.executable,str(copy/'scripts/build-films.py')],capture_output=True,text=True)
             self.assertEqual(result.returncode,0,result.stderr)
@@ -106,6 +140,40 @@ vm.createContext(context);vm.runInContext(fs.readFileSync(process.argv[1],'utf8'
             result=subprocess.run([sys.executable,str(copy/'scripts/build-films.py')],capture_output=True,text=True)
             self.assertNotEqual(result.returncode,0)
             self.assertEqual((copy/'films.html').read_bytes(),before,'Invalid provenance must not rewrite the gallery')
+    def test_gallery_variant_build_validation(self):
+        with tempfile.TemporaryDirectory() as folder:
+            copy=Path(folder)
+            for name in ['films.json','films.html','scripts/build-films.py']:
+                (copy/name).parent.mkdir(parents=True,exist_ok=True);shutil.copy2(root/name,copy/name)
+            for name in ['film-stills','film-stills-640']:
+                if (root/'assets'/name).exists():shutil.copytree(root/'assets'/name,copy/'assets'/name)
+            manifest=json.loads((copy/'films.json').read_text(encoding='utf-8'))
+            video=next(v for v in manifest['videos'] if max(v['still']['width'],v['still']['height'])>640 and v['still']['width']/v['still']['height']<1.7)
+            still=video['still']
+            small=next(v['still'] for v in manifest['videos'] if max(v['still']['width'],v['still']['height'])<=640)
+            variant={'src':f"assets/film-stills-640/{video['id']}.webp",**{key:small[key] for key in ['width','height','sha256']}}
+            asset=copy/variant['src'];asset.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copy2(root/small['src'],asset) # Existing small WebP fixture; no image encoder needed.
+            still['variant']=variant.copy()
+            def build():
+                (copy/'films.json').write_text(json.dumps(manifest),encoding='utf-8')
+                return subprocess.run([sys.executable,str(copy/'scripts/build-films.py')],capture_output=True,text=True)
+            result=build();self.assertEqual(result.returncode,0,result.stderr)
+            before=(copy/'films.html').read_bytes()
+            tags=Links(before.decode('utf-8')).tags
+            image=next(attrs for tag,attrs in tags if tag=='img' and attrs.get('class')=='film-still-image' and attrs['src']==still['src'])
+            self.assertEqual(image['srcset'],f"{variant['src']} {variant['width']}w, {still['src']} {still['width']}w")
+            self.assertTrue(image['sizes'])
+            self.assertEqual((int(image['width']),int(image['height'])),(still['width'],still['height']))
+            self.assertTrue(any(tag=='img' and attrs.get('class')=='film-still-backdrop' and attrs['src']==variant['src'] for tag,attrs in tags))
+            self.assertEqual(build().returncode,0);self.assertEqual((copy/'films.html').read_bytes(),before)
+            for key,value in [('src',small['src']),('sha256','0'*64),('width',True),('height',640.0),('width',0),('height',641)]:
+                still['variant']={**variant,key:value}
+                self.assertNotEqual(build().returncode,0,(key,value))
+                self.assertEqual((copy/'films.html').read_bytes(),before,'Invalid variant must not rewrite the gallery')
+            still['variant']=variant;asset.unlink()
+            self.assertNotEqual(build().returncode,0)
+            self.assertEqual((copy/'films.html').read_bytes(),before)
     def test_page_motion_modes(self):
         for page,mode in [('index.html','fire'),('music.html','sparks'),('films.html','sparks')]:
             tags=Links((root/page).read_text(encoding='utf-8')).tags
@@ -273,6 +341,10 @@ assert.equal(img.hidden,true);assert.equal(backdrop.hidden,true);assert.equal(ot
         backdrops=[attrs for tag,attrs in tags if tag=='img' and attrs.get('class')=='film-still-backdrop']
         expected_backdrops=sum((v['still']['width']/v['still']['height'])<1.7 for v in videos)
         self.assertEqual(len(backdrops),expected_backdrops)
+        expected=[v['still'] for v in videos if v['still']['width']/v['still']['height']<1.7]
+        for still,backdrop in zip(expected,backdrops,strict=True):
+            self.assertEqual(backdrop['src'],still.get('variant',still)['src'])
+            self.assertNotIn('srcset',backdrop)
 
     def test_music_build_validation(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -328,21 +400,6 @@ assert.notEqual(baseSig,updatedSig);
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
 
     def test_img_aspect_ratios(self):
-        def image_size(path):
-            data=path.read_bytes()
-            if data[:8]==b'\x89PNG\r\n\x1a\n':
-                return struct.unpack('>II',data[16:24])
-            if data[:4]==b'RIFF' and data[8:12]==b'WEBP':
-                chunk=data[12:16]
-                if chunk==b'VP8X':
-                    return int.from_bytes(data[24:27],'little')+1,int.from_bytes(data[27:30],'little')+1
-                if chunk==b'VP8 ':
-                    w,h=struct.unpack('<HH',data[26:30])
-                    return w&0x3fff,h&0x3fff
-                if chunk==b'VP8L':
-                    bits=int.from_bytes(data[21:25],'little')
-                    return (bits&0x3fff)+1,((bits>>14)&0x3fff)+1
-            return None
         for page in ['index.html','music.html','404.html']:
             for tag,attrs in Links((root/page).read_text(encoding='utf-8')).tags:
                 if tag!='img': continue

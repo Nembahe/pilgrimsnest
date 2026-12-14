@@ -38,6 +38,8 @@ Verify each candidate independently from its own public video document: `statusC
 
 For the still, prefer `cover`, then `dynamicCover`, then `originCover`, and skip any frame that is effectively blank. This matters: `originCover` is the video's first frame, and many of these videos fade in from black — preferring it produced one identical black still for 33 videos before `scripts/test-site.py` caught it as placeholder reuse. `dynamicCover` is a nine-frame animated WebP, so seek through its frames rather than reading only frame 0. Do not choose the frame with a numeric threshold; render the frames and look at them.
 
+After adding stills, run `python scripts/make-still-variants.py` (needs Pillow) before `python scripts/build-films.py` to generate smaller responsive stills.
+
 Note that profile-grid scraping is unreliable: five public posts never appear on their own grid, so the dependable route is a link supplied directly.
 
 Update `films.json`, including `verifiedAt`, verification flags and boundaries. Never store credentials, cookies, signed media URLs or owner-only content. Regenerate the HTML from that same manifest:
