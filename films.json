@@ -122,6 +122,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7616806068517211412",
           "originalSha256": "52c1a1d5f48b4938c055c5e148d9b022fed1ceac2fdc91c1275bef986a9038d9",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7616806068517211412.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "e2ddcae60e857847dfdbd7d3fd08802bea89b3351f68b188fc05f6502d4a3dc3"
         }
       }
     },
@@ -203,6 +209,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7552199629354339592",
           "originalSha256": "a9f47460ed91949ecfc53f9e5fac5cdfc1c0b26ce0417d1eab3e2629977c4009",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7552199629354339592.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "436935d6e356a9b4abe3b2d17281da9fc9b7e093bfb339b853c4b47402de9c7c"
         }
       }
     },
@@ -230,6 +242,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7544991848507411719",
           "originalSha256": "2b1b3de05c506ea865ed5373b45cd147be46d82ff80c4f9c7c84c483a2f1198a",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7544991848507411719.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "66cd1f2f1824fe06d0c844b324070de9dec73b432466904f9fd3d552ec9b5360"
         }
       }
     },
@@ -257,6 +275,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7524258423094005048",
           "originalSha256": "4ea4e72b9519087e5fafd74b2820c44a2773216055f1a8849ed0b6dd9b41c6bf",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7524258423094005048.webp",
+          "width": 640,
+          "height": 353,
+          "sha256": "4cb8967d25bfb2a69a945f1d57a3d99e66eefdf8be89c870dab632fec7add97d"
         }
       }
     },
@@ -284,6 +308,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7493184643601091845",
           "originalSha256": "69cb796589349dc3b8afb380919f9e91f9b4d461a318e3da4e361e925aa92ff9",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7493184643601091845.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "49b9036dac95fcad1078704130c7b90623b1e4d5236ef4aae8567c1d6714e635"
         }
       }
     },
@@ -311,6 +341,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7492379630243040517",
           "originalSha256": "9b7352716406b1aa54d7a43e6d63d8036240ed8949135a0fed01a3d7373672c1",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7492379630243040517.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "949fdfe3a02527c3c2519e1329566048c9f7c969ab57cf198f6568b76e398c06"
         }
       }
     },
@@ -393,6 +429,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7473105559298919685",
           "originalSha256": "c6961188ae5fc0a7c1ed283a2b6eec176bbab23f935107a8f2c5ab039ff298b9",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7473105559298919685.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "f6a1ac08bad1819c57660fc16aed536aa7877385053e255f2d92f6d57d99cc7b"
         }
       }
     },
@@ -421,6 +463,12 @@
           "originalSha256": "9c00a97b33e8d5665e1d6fce0ba9623663cf7abf8dc77b79081695bce91a1437",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00",
           "frameTimestampSeconds": 2
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7472093736634207543.webp",
+          "width": 640,
+          "height": 365,
+          "sha256": "2fc0e3de17edd5b616b9b02886b992b99b069e2f3d976f3eb1ef031cbfce75fd"
         }
       }
     },
@@ -475,6 +523,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7463867348361972998",
           "originalSha256": "d967155b29d065c19153617a320a69a9d84cad1b8a23d0b3539d54f2a2000cb9",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7463867348361972998.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "45cc706998738ab8c79567238d61aded4ab460b10549abd20bafa83203365fed"
         }
       }
     },
@@ -529,6 +583,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7461195298732346629",
           "originalSha256": "14ec9f95d8c44cbc815c71b2bf761fde65e375348790eb3a8a6336eb1589492d",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7461195298732346629.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "04c6f504d1f9ab938ca1025980df819a78af79528eae4af2e1e3103a1fefe0de"
         }
       }
     },
@@ -583,6 +643,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7457231834175393029",
           "originalSha256": "723b8dd94f40b101febf2b4aae2c29f11192590bfcb317e319fda1fcd4e7b95f",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7457231834175393029.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "e97cb96e66c21b3ae9dbc67c4ed421dede5c00eb418d4c3c84c6f1bb94595908"
         }
       }
     },
@@ -637,6 +703,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7455098775414066437",
           "originalSha256": "86df5e7bd8a92a1c69e71ae4f9a40053277c91a7dad62bcde8b1374db164fba1",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7455098775414066437.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "e73a5c03ac5cb6778585c2728db84aadf7121e57635e14ebc3900659c467989a"
         }
       }
     },
@@ -745,6 +817,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7450276960879611142",
           "originalSha256": "32ce331ef958c5c1cd95531e1ba30d24f0c763111cb94c337731c2aee328fda0",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7450276960879611142.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "39d87f73305e65f4b2fcbccd59e44df3812ed12ef48d5147fd759385df5973c1"
         }
       }
     },
@@ -772,6 +850,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7446363150036831493",
           "originalSha256": "ab61fbf5c5c14cd36a3ccd7263d3a681e1daf97ea2971ee69b43479dbc88eef7",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7446363150036831493.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "aa6f62bd77600ddde373f452baf54e44810924bac3a7141fbdaff1558f41f967"
         }
       }
     },
@@ -799,6 +883,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7445582128693153030",
           "originalSha256": "fe423abb90823cf443f48b0dc68f6500a6edc5d48ef249000826766272cba4de",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7445582128693153030.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "5a3724ab238195d5c381e8f9f3c8c1085b1af056bf13aefcb4bdeb38b3fb7743"
         }
       }
     },
@@ -826,6 +916,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7443890056923860280",
           "originalSha256": "f794a7b9fdced5c55ae1d0dcc8a98a03ac3489abf6ba32376d128c7ec4353737",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7443890056923860280.webp",
+          "width": 480,
+          "height": 640,
+          "sha256": "d6bf62691e6e3cdbbba76e440cf7cfc8c38395eee82131453fc98f360b11bb28"
         }
       }
     },
@@ -853,6 +949,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7439677062878743863",
           "originalSha256": "672979e2416523e120ea600185caebc29aeeadac542b9b142053b0f7262bc3fa",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7439677062878743863.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "9d384972b4fb5b644b420f9a76520308989333b9b828c08413c3e7a4fc432608"
         }
       }
     },
@@ -908,6 +1010,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7401403377353100550",
           "originalSha256": "0b81ee3c13eb9fdf43049b9b1746188431f73357c56f4a49f4572e6f32bbdab9",
           "verifiedAt": "2026-10-28T16:26:01.709435+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7401403377353100550.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "3b6b682ffc97da34da1fec72fc9ee683afe5696dffa590eb9bd0e949c91cda09"
         }
       }
     },
@@ -935,6 +1043,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7399919509198408966",
           "originalSha256": "e5138907a96072f89c80722db083d24f714673e7a28a0fb5d52e9a422f8e5c27",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7399919509198408966.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "421049dd57134877d167763396ecd6542f97f0e271d627ce22cef68d28959bf0"
         }
       }
     },
@@ -989,6 +1103,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7397761456898428166",
           "originalSha256": "5c974bad22e52f4d043c51b7ca561ded4113336d56c135ac7372cf9ab67bfaca",
           "verifiedAt": "2026-10-28T16:26:07.082541+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7397761456898428166.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "522a7711b9c3511c09c1cd16e322f42a19f409d0710f6096674525f97c6e5d75"
         }
       }
     },
@@ -1016,6 +1136,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7394666718183836934",
           "originalSha256": "37d0a0a56f7ce37617a29eb1f70c54242cd84d37e6942a8265166fbe0d3011b1",
           "verifiedAt": "2026-10-28T16:26:10.658152+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7394666718183836934.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "fa0f3a691b9ba6f5c6b5069dddc622620e71a08f005ee5ae95e2199c992e8b30"
         }
       }
     },
@@ -1071,6 +1197,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7392937697188318469",
           "originalSha256": "a5adf457115b1cbb5ccbda4e96cb5b183be67270ebfcf42e53ea4e7ee7280971",
           "verifiedAt": "2026-10-28T16:26:13.180921+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7392937697188318469.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "2429c1a6229ba126eea6cbc70efc59241932b24320a0d330a0e2e0582c17689a"
         }
       }
     },
@@ -1098,6 +1230,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7392866787596979462",
           "originalSha256": "e05ecdbd75e8bd963333794aa47969ace99266ca670cc8f95fb17e1d454104a9",
           "verifiedAt": "2026-10-28T16:26:15.312595+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7392866787596979462.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "42517e1ae8d8ace9a874c77bf5f4969c9612e7186dee969ec321390d9e2a1678"
         }
       }
     },
@@ -1126,6 +1264,12 @@
           "originalSha256": "773d10a5745d5a21db431848ad56c5281c7b0e1b0694c346566ba0965cc27555",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00",
           "frameTimestampSeconds": 11.2
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7390027249791143173.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "ed2249fba78ca10101e38b280e22db98b75c8e8f040180890a7af9d533a0282d"
         }
       }
     },
@@ -1153,6 +1297,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7389745209678105861",
           "originalSha256": "c8d8d8d029bbdb936149f4975ce400382e2d045c4763c1505a99a1f96cbe5bd7",
           "verifiedAt": "2026-10-28T16:26:18.410623+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7389745209678105861.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "bf493fbf5a638e7f1264972ed8f934e46e10acacd6075d2982fda88e73b77881"
         }
       }
     },
@@ -1180,6 +1330,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7388606359832415494",
           "originalSha256": "df712760dc76ba10273454b183cad4f7ee501228193a0dc0f323e3c3a7e393b7",
           "verifiedAt": "2026-10-28T16:26:21.317315+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7388606359832415494.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "24658bc0a32deb495dae2a0372cc3587e3fcc947d3cbdeb9198cc3ca1999b06a"
         }
       }
     },
@@ -1235,6 +1391,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7388079627157245189",
           "originalSha256": "ac2f592a68d8132bec76da7a3cc642b103adad54389e67e4b232e1ac7e778ae3",
           "verifiedAt": "2026-10-28T16:26:24.569071+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7388079627157245189.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "5431b91d4c2481dd32e2e581a3bce6c5a79940d8093c9a14dd51be42e3785a42"
         }
       }
     },
@@ -1289,6 +1451,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7386637164500602117",
           "originalSha256": "ba920262a04d76699eddac3066cae7a8bd636691f62d7a053a5d1a7a1ef5630c",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7386637164500602117.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "32c5fc392554c067bf25f09231a3317f96f2d788f2243601f473188250ca6e2a"
         }
       }
     },
@@ -1344,6 +1512,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7383981322513042693",
           "originalSha256": "f3777ab0559323b3c1d2ed2109df27fff5acc754af2338a87f62f0e4850f8fd4",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7383981322513042693.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "a5cc83ce79461036afc325c6565aa0963afe1d548ca4560d094d1ec88fd89c88"
         }
       }
     },
@@ -1398,6 +1572,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7382469148930002182",
           "originalSha256": "cfc21cd10b1e39717cf09cb23782b77025e717f4c90f61a9c2905d0dc831b03f",
           "verifiedAt": "2026-10-28T16:26:33.099557+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7382469148930002182.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "31c10760338c4bff7a02a97b32db5c6597c0879a25f51cf9d6d954fdcc07b61f"
         }
       }
     },
@@ -1425,6 +1605,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7381836612541385990",
           "originalSha256": "45e5614c05f133155400c73cef93e41ff227f0c67b13354a1a6210f00b5b1af8",
           "verifiedAt": "2026-10-28T16:25:58.806555+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7381836612541385990.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "f7ef292f63da0d6201038c5530c1a7e9e6da013d9c53032a78a1b85524713c70"
         }
       }
     },
@@ -1480,6 +1666,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7381043538680614150",
           "originalSha256": "ad7fc8667cdecfb02daa75bd7011ea7dbbf657cec8bf6cfac8aa276d7cc6ea7b",
           "verifiedAt": "2026-10-28T16:26:36.034346+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7381043538680614150.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "6cc6a0a91893512f316be80eefc2537704c5140d4d9295ed6ca8013f1d3cd569"
         }
       }
     },
@@ -1507,6 +1699,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7380784625758653701",
           "originalSha256": "339faf996f6415ce1c72a69bbe9c73c5635fe2740ada7645e5972ae43db6c4fb",
           "verifiedAt": "2026-10-28T16:26:39.954423+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7380784625758653701.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "bd8605934eff41d745ea55db4908734b153355f3863269f43e41fc78395f2ef0"
         }
       }
     },
@@ -1561,6 +1759,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7380039240786267409",
           "originalSha256": "fcf74312d1e707a0bee6d9c86e2e1544baad1016da28ea6d5e8738976b484108",
           "verifiedAt": "2026-10-28T16:26:45.542208+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7380039240786267409.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "e9db0090d92626ec6095eb35306d34967f33ce60955e36aec091397cde9d89cf"
         }
       }
     },
@@ -1588,6 +1792,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7380034289469099281",
           "originalSha256": "1157ee6439e1d173c50ed7a66fe964aecb22962e5fd30add596dc306a5eeffca",
           "verifiedAt": "2026-10-28T16:26:48.940551+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7380034289469099281.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5f0f9d92659199a272463be5be43bd25ad1bcc0c085a4b405ee86f8ef3987a0b"
         }
       }
     },
@@ -1615,6 +1825,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7379979797528661249",
           "originalSha256": "73df860c9876e3837ef46325e80704a460f01d1b2dd953ac2d5c5b92009d7573",
           "verifiedAt": "2026-10-28T16:26:51.791479+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7379979797528661249.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "f009bb9deff883dd19db3028d9025e017295bc12539120a611cabde5f0a438c1"
         }
       }
     },
@@ -1669,6 +1885,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7379877818575916293",
           "originalSha256": "7aeb88621f055aca2b2f27d911def572b83804489ce7e620f0cab29ef449c2b2",
           "verifiedAt": "2026-10-28T16:26:59.353715+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7379877818575916293.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "bf49838f877f2e0d0c78c94f03aec8362c1401de4b9b92c380105df2de035042"
         }
       }
     },
@@ -1696,6 +1918,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7378859110214749446",
           "originalSha256": "f0160d8d53f3a9c564d8d7c7e9c06ccb90868803a9acbfee53e9966d4c5e42ec",
           "verifiedAt": "2026-10-11T09:01:57.702765+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7378859110214749446.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "e332dc9e5584236ec0992b1a568039eaa40449afd93e1dc758c38838f6fdb15b"
         }
       }
     },
@@ -1778,6 +2006,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7372523956290604293",
           "originalSha256": "acf0a3cf1cb21c79796da3568e2cc40247bf0892e61d375f00846d5e3ebe9090",
           "verifiedAt": "2026-10-28T16:27:14.202566+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7372523956290604293.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "82ef2a7c1ba6ab3eef12a47d6367a3f337aaabbd4b669c3dadee0761347ad2bf"
         }
       }
     },
@@ -1805,6 +2039,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7371794756998941957",
           "originalSha256": "e1b46b3b91f04333c5eb9c572202934a13a9dba06587109e623173a5baf84bf3",
           "verifiedAt": "2026-10-28T16:27:17.014620+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7371794756998941957.webp",
+          "width": 640,
+          "height": 360,
+          "sha256": "f0124fd00735090ff4eec754d9188a153fdc4e80af92d1e3f3c64993f04767ce"
         }
       }
     },
@@ -1832,6 +2072,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7369605666832436485",
           "originalSha256": "4187a8c9d48ac0d3c7904a3d0259ce035233f628e12f7571fcab9037819a4232",
           "verifiedAt": "2026-10-28T16:27:08.738228+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7369605666832436485.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "76b994e3b37015ace47a41f70a1e72f3beb3da12a4e196f8f9925e7396aeb8d0"
         }
       }
     },
@@ -1913,6 +2159,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7367409268988955909",
           "originalSha256": "bea8cc8fa96ded4f100ba0b43200ba736399ff99394356f82abef73518c97cc5",
           "verifiedAt": "2026-10-28T16:27:28.530568+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7367409268988955909.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "8526fbb8213bc0d0cbbd8cedccf5b426b1a67dcd04d5fa4f6ff9ea336c12e585"
         }
       }
     },
@@ -1940,6 +2192,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7365441920622972176",
           "originalSha256": "c66682b6a5e1aa09baa783049b06d9c6d1c70d679093bcb63bddcc08dc731ff2",
           "verifiedAt": "2026-10-28T16:27:31.524219+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7365441920622972176.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "e07407b639e7b1d117315f8a669092cd2d441ad816d8b289a09d5da02db8a054"
         }
       }
     },
@@ -1967,6 +2225,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7365129327018642705",
           "originalSha256": "d0ac4d0b04ae97c86b8c718f6b542752bc93add5062212a7e17dc19746a7bc64",
           "verifiedAt": "2026-10-28T16:27:34.412616+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7365129327018642705.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "c2ac93b9c5cdeb4e071c264a19c5960c92a059aa1dac33746e609833ab2d0de5"
         }
       }
     },
@@ -1994,6 +2258,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7363328283410304272",
           "originalSha256": "9239785f5fd31674119dd259c32bf9edbccd6184744d51b77294057903554f24",
           "verifiedAt": "2026-10-28T16:27:39.681108+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7363328283410304272.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "ad1178b1aa9944e8135cef3fd6d7a184529648049d02ba56c36461d811f8fbe8"
         }
       }
     },
@@ -2048,6 +2318,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7360324508080753926",
           "originalSha256": "c55bdd59c3d08b972173df8f0baf896fb1a5391d200240f4f9ed3a5053da8f02",
           "verifiedAt": "2026-10-28T16:27:44.966976+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7360324508080753926.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "cae2d8582a2319bc2a8bdd07a5ab7433bb583cff7121331fe8ff337d7550cd8a"
         }
       }
     },
@@ -2075,6 +2351,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7359188767338450181",
           "originalSha256": "35205fee5376d6dd01a248fbca94e04512ceb5a28c606a5ca16a33760b7396f2",
           "verifiedAt": "2026-10-28T16:27:47.826553+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7359188767338450181.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "202a7d4e05b76d0a30c2493b8a7dd1974550a41e53ccc23b5e0bf9608a3bed81"
         }
       }
     },
@@ -2102,6 +2384,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7357687412912377094",
           "originalSha256": "49d10af21fc0689ca21c6eb1e7ff86622298af5e9681ad39be71576c8df87c85",
           "verifiedAt": "2026-10-28T16:27:50.469973+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7357687412912377094.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "b20eebccaf60994fe0315d68bee47b5bc4a8af14b291aea712b105661538a214"
         }
       }
     },
@@ -2156,6 +2444,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7354724648304528645",
           "originalSha256": "3e12c7443ccaaa7b33609a4c91933573c1c31a206169c86f785a48db38af45d9",
           "verifiedAt": "2026-10-28T16:27:56.881755+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7354724648304528645.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "7901034cb858fe0dd4a3017b20af990642cf3f8f094cb913db6ebf4c0e4b83eb"
         }
       }
     },
@@ -2183,6 +2477,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7354459550688283909",
           "originalSha256": "d5876e67aa5f964110545a613d36ee6b6c350ac64897994d320ba4562d368ab9",
           "verifiedAt": "2026-10-28T16:27:59.508783+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7354459550688283909.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "2fe3a8682e53777314d6fb31e6b8114b37b4c021eea737061a633ee38ff5511b"
         }
       }
     },
@@ -2291,6 +2591,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7351713287676890373",
           "originalSha256": "aa97df7f0d8e9056a310088a07fa51542cf39ea91b5206a724a504a206400205",
           "verifiedAt": "2026-10-28T16:28:12.570678+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7351713287676890373.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "e75adf04fa32425ceb4bf56e5bd0151431e4c83009706cb69240940f11c0d80c"
         }
       }
     },
@@ -2319,6 +2625,12 @@
           "originalSha256": "de57f41ef2c4bb2c6d2e55fd91a8d6dfc83f3e33c865f735f6aa72d4f11ca6f0",
           "verifiedAt": "2026-10-28T16:38:31.789248+00:00",
           "note": "Every published cover variant for this video is a blank frame; originalSha256 is that blank cover. This image is a generated title card, not a video frame."
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7350226247915441414.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "21bb6bf211183e49a9e0fc45695b0531f0938468cb72dacc2de49a1c45edb6c4"
         }
       }
     },
@@ -2346,6 +2658,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7350028530383719685",
           "originalSha256": "f196b1d501d3d3fa58ca6950a53da0e65a720044fa3548c650b2ca158873cdfe",
           "verifiedAt": "2026-10-28T16:28:22.211810+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7350028530383719685.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "fa2a772cae96795352c2460fc22f281170336afd92331ff20a693e92de9dafc6"
         }
       }
     },
@@ -2373,6 +2691,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7349949183404608773",
           "originalSha256": "4f5dfaed44c8bc26f2208f4b38e3a425af3665d0bf31c5bd9d92c352dba6106e",
           "verifiedAt": "2026-10-28T16:28:25.167388+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7349949183404608773.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "cdbad3aece38d9415f8097c2b17c2ae1550a66e38d55fda1fe42bd10b52c580c"
         }
       }
     },
@@ -2400,6 +2724,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7348877462215888134",
           "originalSha256": "23edfa60839ea5c0a2e2bc87a6221a2730a2d975517ba92736f78ed8034599aa",
           "verifiedAt": "2026-10-28T16:28:27.832851+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7348877462215888134.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "f619dd1ad7c1f2feb3bec294e78e2fa675fb74f9ac1f331f19cc1dff54090c71"
         }
       }
     },
@@ -2454,6 +2784,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7346988958313762053",
           "originalSha256": "5ac7a6edee4905087507e4dd7e4d9717cfd20b6dc34ec177d13d71e7b91e4e1f",
           "verifiedAt": "2026-10-28T16:28:33.597645+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7346988958313762053.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "7937fa3e56d65d655970baef17e3119bf0ced9215fe3f6b69ac70ef1d9fbd959"
         }
       }
     },
@@ -2481,6 +2817,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7346566230750317829",
           "originalSha256": "9a0ecd9646a66154ec2f8e584b59286ac461bbf81ffc715ebe575e7cba0d4dd1",
           "verifiedAt": "2026-10-28T16:28:36.639946+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7346566230750317829.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "d3b809e4ac562b6355f6a6165371e2bae4101773156eba8928bc85f91391687f"
         }
       }
     },
@@ -2562,6 +2904,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7343224537258937605",
           "originalSha256": "63411481159e6ac363418856330178da12c3e6efa0e603722379bc1096968b20",
           "verifiedAt": "2026-10-28T16:28:45.536140+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7343224537258937605.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5cef6df16469007c122a82e10af06a3b7a70f6d367428940dbacc776e31646d6"
         }
       }
     },
@@ -2589,6 +2937,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7342816415637982470",
           "originalSha256": "b226ab21ee935de56e83124cbd6ebfb6ce66728a62b91a5ec3d529a629c4d207",
           "verifiedAt": "2026-10-28T16:28:48.488797+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7342816415637982470.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "877e7de3b01bbd24ec9b2462fdc5b67e49aa261e41031a555cf7ef756431f73a"
         }
       }
     },
@@ -2616,6 +2970,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7340659488938036486",
           "originalSha256": "63442b46aba4933d8e2865ad611143830d594171e15dacd28992b371fb125393",
           "verifiedAt": "2026-10-28T16:28:51.803532+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7340659488938036486.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5cb4cd530b93e2568be4ebecde96e03f090a0f236cd0c5afa3a9a245671d9e75"
         }
       }
     },
@@ -2643,6 +3003,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7339988863374413061",
           "originalSha256": "e2382aa3622cd599d72a932a39a94bcdeab96fd9e388f2290172f639aee3c98a",
           "verifiedAt": "2026-10-28T16:28:56.286784+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7339988863374413061.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "a7ee6a1cd7aa81d2fae87f19611759f29dea61507aab7da24db8c3c96c39a5d4"
         }
       }
     },
@@ -2670,6 +3036,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7339171013378280710",
           "originalSha256": "027860d598f049f0aa3e77376fd3cb52a060ec616e56d65085ad78692da07e3e",
           "verifiedAt": "2026-10-28T16:28:59.103153+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7339171013378280710.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "3058613fc01675e2c12886345de48f3c8684bab6ed8f7c88753f4adc9c55df80"
         }
       }
     },
@@ -2697,6 +3069,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7338434243376286982",
           "originalSha256": "1ed20faf610fc234447d0b87539e8abaa983fd1da0109dd584757548dbdd1021",
           "verifiedAt": "2026-10-28T16:29:01.735646+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7338434243376286982.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5573c10317db8f734b1473a7cb6a3dbc86a6181472f7366b987f7d84cc078ac1"
         }
       }
     },
@@ -2724,6 +3102,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7338372073246575877",
           "originalSha256": "371ad2b6979d1df6cec4bdcf49bf7cf9525e0f9a367e68e91a97ab8fe95e3cb5",
           "verifiedAt": "2026-10-28T16:29:04.341339+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7338372073246575877.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "df2a553c8ea26e063d2ed647171b8d460a4cd7d7462eab4ec4290ec504979073"
         }
       }
     },
@@ -2778,6 +3162,12 @@
           "url": "https://www.tiktok.com/@thetruegentile/video/7337834405437639941",
           "originalSha256": "220748aab26d3d5b93098f417da58bfd6c3532d29f8efffa8e4c98c1cf577192",
           "verifiedAt": "2026-10-28T16:27:02.527632+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7337834405437639941.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "f02a532907e0958ba2f666deff9cd794d3c4f85ea2dbb6ae548f0edf4bdb1667"
         }
       }
     },
@@ -2805,6 +3195,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7337777627836583174",
           "originalSha256": "717b0694b113186fa9787bf9f8c9ebe4d883239317fc21dea1584d898b712d77",
           "verifiedAt": "2026-10-28T16:29:11.021514+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7337777627836583174.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "92f844ebc6979d8ff599890aa6c18d862987c6e2f9e94984a268208928d00ff3"
         }
       }
     },
@@ -2832,6 +3228,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7337591561150008581",
           "originalSha256": "1291caeaab0b48fcec2cb34c00eb340c5a7d4720f1008490924a46bc20cca8d0",
           "verifiedAt": "2026-10-28T16:29:13.858044+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7337591561150008581.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "8239085e59f0b9aa5e2eccf8c47b34da258f156bfa179628ce78c76247cf79e2"
         }
       }
     },
@@ -2887,6 +3289,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7336477585984998661",
           "originalSha256": "3c5517f98a6475f5865891e7b3a0e0f153bc10877e97083009651b2b4c0b40bf",
           "verifiedAt": "2026-10-28T16:29:16.682077+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7336477585984998661.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "9976b6250f1b8616ed8d0b754fede5cab71d1d4812792ead407804ceecd6c16b"
         }
       }
     },
@@ -2914,6 +3322,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7336227510025342213",
           "originalSha256": "f78f50a3be26a997e8b45d1e8575d57bd2a0a6e0474b241aa8b2409f7de3cafc",
           "verifiedAt": "2026-10-28T16:29:19.521212+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7336227510025342213.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "e2b367ba7444a9157f4e446d9d18d4451f8e292b410c60dccc4442a3ba90d4bf"
         }
       }
     },
@@ -2941,6 +3355,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7335065478416715014",
           "originalSha256": "472b029c20d2ba74269a8b428047a6eb5c20e37ecd0cd9f0e0ec81dd9b87019c",
           "verifiedAt": "2026-10-28T16:29:22.750294+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7335065478416715014.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "43f67a67e4d166387bf5e59a8a88f5e6f0bd98c46e26033b31d603592e4335aa"
         }
       }
     },
@@ -2995,6 +3415,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7332168229256760581",
           "originalSha256": "ab03d0b0b27cd7285e7386e7d12fefad474fcdfade72b32e3c25e248426ed22e",
           "verifiedAt": "2026-10-28T16:29:28.968862+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7332168229256760581.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "4cb886d8febd5b6a1099280ce17e5beee2d6c1cd91d37af8302f6cc384842409"
         }
       }
     },
@@ -3022,6 +3448,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7329888518161960197",
           "originalSha256": "f14514ae84e5833f890c4af94791131309dd4d536332b4e5521362a98773c257",
           "verifiedAt": "2026-10-28T16:29:33.332004+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7329888518161960197.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "65d8c59f08c0dd8e29255cc87e3f97b5e3ed6fca0e3faff9c2b597d584553ae9"
         }
       }
     },
@@ -3103,6 +3535,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7324624078344572166",
           "originalSha256": "1ae49a29f3caf02ab71290546a8c0fe5989fda687fe0f12becb796f49d5c2f1c",
           "verifiedAt": "2026-10-28T16:29:42.296289+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7324624078344572166.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "02003d448b4fc86ff3fd99c45fd9d0666709471150a908fab1ad61dd30a2b5c0"
         }
       }
     },
@@ -3157,6 +3595,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7323982658604649734",
           "originalSha256": "4ebb7c13ad5abbe12129b5d5aba0380864f230e8c34096f7ffad4cbb9d43290c",
           "verifiedAt": "2026-10-28T16:29:48.280397+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7323982658604649734.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "1a0bab62e211cb4711a5d7eb156da981a8781242195a88dcb6ca6e0f875a6f7f"
         }
       }
     },
@@ -3211,6 +3655,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7320313765453450501",
           "originalSha256": "fd8dd17b75f73733ca7b2e991b8fdbeaa63004b4ec721f5f0f8cd195d868f545",
           "verifiedAt": "2026-10-28T16:29:59.097458+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7320313765453450501.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "09bb4cf41461e8a1236bfea844eb43b8888e53c4050579119205e02965f0bc07"
         }
       }
     },
@@ -3238,6 +3688,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7320284329991589126",
           "originalSha256": "2ca7a2d7a971a2b9f90f338936a9834f7646b0eae50d145d9a38d8ddd7459d60",
           "verifiedAt": "2026-10-28T16:30:01.746174+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7320284329991589126.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "381a683b5e0f9c5951b6c0cbe43441b8d7746c3b730d2daebd19943277042c9b"
         }
       }
     },
@@ -3319,6 +3775,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7315016414379658502",
           "originalSha256": "2eb076585e3f165553a601eb8ed3e8aa51222b11812db532a8a6143eae3459ed",
           "verifiedAt": "2026-10-28T16:30:12.463127+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7315016414379658502.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "001dc54595efa85504509591aca3854fe2f574a6219ae5b9becf3390408a2715"
         }
       }
     },
@@ -3346,6 +3808,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7313661361932799237",
           "originalSha256": "f85a4c902af66d56d3b1f7b51a860889f7c8780ad3fd29d573da4b4b5c92cf2a",
           "verifiedAt": "2026-10-28T16:30:16.396170+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7313661361932799237.webp",
+          "width": 357,
+          "height": 640,
+          "sha256": "8c78ccf15057fb0aaecf3a9b4a746a07892ad6253cb3a629f1f7c8edb4892b0c"
         }
       }
     },
@@ -3373,6 +3841,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7312804042831318278",
           "originalSha256": "40e86b246a549a7fe0b6a911b2c8076365c7320327303f8e995f7fe60ff3c810",
           "verifiedAt": "2026-10-28T16:30:18.949592+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7312804042831318278.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "22675650402bb7ea4e037b433b2bce08503da40cc64f3874e35a2e7b3e36aa0e"
         }
       }
     },
@@ -3400,6 +3874,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7312344894733847826",
           "originalSha256": "0a120892c90600f19b3740d5eb74e3fb734ec2892ce9097c0159d8606fe187a9",
           "verifiedAt": "2026-10-28T16:30:21.891964+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7312344894733847826.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "49ff331c37a96980909d724a1e4ead5445fa10b30b1ee85501856046736a9716"
         }
       }
     },
@@ -3427,6 +3907,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7311704080328461573",
           "originalSha256": "b675ab0c99a5ec4fa9dd8f4299cd7356d6cd79726a514e282b72258faa48d4e4",
           "verifiedAt": "2026-10-28T16:30:25.035283+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7311704080328461573.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "c997c15ce9610ea80e058f8aed9a49c30d0d241ebcdcc41c70e3d21b50eac5a8"
         }
       }
     },
@@ -3454,6 +3940,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7311306419867880709",
           "originalSha256": "e1ca48d7096eaa376aa481407ff7c3a1d93559e5c5964c6f9e4ce94445e8a4c6",
           "verifiedAt": "2026-10-28T16:30:27.900101+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7311306419867880709.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "a02f5ff85e309518af6940efcc02cb198b4cd934627a5fa57480d8cb7f297211"
         }
       }
     },
@@ -3481,6 +3973,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7310560428919115013",
           "originalSha256": "d09cc866c9a224076412aa4bf767cd6d80610b277ff3e08ab32534265fe8fec7",
           "verifiedAt": "2026-10-28T16:30:31.409719+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7310560428919115013.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "d0db30bc3c5d9bdfaa1e44cda7712a6600e4c55be115e6dc5a84bbceb5b8d442"
         }
       }
     },
@@ -3509,6 +4007,12 @@
           "originalSha256": "2a8fea3e32e1847c063841d7ff80b5f96367d79036f8e54830cfe0290d8af3c7",
           "verifiedAt": "2026-10-28T16:38:28.899195+00:00",
           "note": "Every published cover variant for this video is a blank frame; originalSha256 is that blank cover. This image is a generated title card, not a video frame."
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7309949286018551046.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "268d891be5ef786f648e742a09e49b175d602912d559eca9fee476d6d8a832ad"
         }
       }
     },
@@ -3590,6 +4094,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7307312019068161285",
           "originalSha256": "7a0ad402262f2d9357b4585fcaab4decc991fbb5a93bdf657c47b4ad42f66c90",
           "verifiedAt": "2026-10-28T16:30:49.182169+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7307312019068161285.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "f4fee9e07baa40a432be6adc0a3b167ccf2b1a4d5862b7a3638d462d71ebcf95"
         }
       }
     },
@@ -3617,6 +4127,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7299405316830186757",
           "originalSha256": "aff7b63582b44e0923c18637e521e24197025179230aa5385e6ba66815825710",
           "verifiedAt": "2026-10-28T16:30:54.957476+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7299405316830186757.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "632a816accff8d258b26d1fd926039587a465b7fdad9c1e8f5a921d6eba1afff"
         }
       }
     },
@@ -3644,6 +4160,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7299316765803220229",
           "originalSha256": "8e1cc15d996735de73f0f6da058d7acc9af0654b54f38507e53631c77ef84d4e",
           "verifiedAt": "2026-10-28T16:30:57.905432+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7299316765803220229.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "40d42bcb15f9c7eddf3cdc42cd7d512ae10e980fe236b882faed85411c4ba6bc"
         }
       }
     },
@@ -3725,6 +4247,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7298073809595157766",
           "originalSha256": "e5b8962ef9eb79b25ca9862da2f0fb9b65f4eb0fa6d888bad28245d0ddf87b38",
           "verifiedAt": "2026-10-28T16:31:15.575482+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7298073809595157766.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "739e17bc77c99280ac71095971d767e7476c3924e36ef7b482ac2e48cbcaec37"
         }
       }
     },
@@ -3752,6 +4280,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7297964501972815110",
           "originalSha256": "eb7c548324037afb3e4f53660f029098916036e5404a3351488e2dcdfda117d3",
           "verifiedAt": "2026-10-28T16:31:18.475581+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7297964501972815110.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "8fb5dd3efbd835da1301b42deafa0e03ce4e008aa30a10e2dc059d0e9aecb525"
         }
       }
     },
@@ -3779,6 +4313,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7297878654816636166",
           "originalSha256": "e9772f9cb9065361fc76711e2e37fd31d9a8a1defa3b0cc3cfb89a2e900fefab",
           "verifiedAt": "2026-10-28T16:31:22.733925+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7297878654816636166.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "dcb1a884796cbe64fcdfa6bcbf537e9c7d7ff75104df361e8e9c414de3c6b1d7"
         }
       }
     },
@@ -3806,6 +4346,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7296839554298875141",
           "originalSha256": "889413be44a9fc736a581a9bbe7d0c6b4418995be1e5c2ab71bba55ac640df26",
           "verifiedAt": "2026-10-28T16:31:26.053374+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7296839554298875141.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "68a905233af25592a3735475a22d63a0ed43354c80c5319cca67addff0a16f65"
         }
       }
     },
@@ -3834,6 +4380,12 @@
           "originalSha256": "0783dfcea3bd8dd3f9e8c717a599f1d2cd18b68481202d822d0129a597f2f5de",
           "verifiedAt": "2026-10-28T16:38:27.654538+00:00",
           "note": "Every published cover variant for this video is a blank frame; originalSha256 is that blank cover. This image is a generated title card, not a video frame."
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7295927674826919174.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5b38ddce9eda4daa4681a4e478c8f5d7197031dbd3418f71ba5f28f4dbe6b1b4"
         }
       }
     },
@@ -3915,6 +4467,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7294526742482439429",
           "originalSha256": "815e8743545a29f57dd3773c7cb4709bf2ceb9f66dca8ccf3030174664f51ceb",
           "verifiedAt": "2026-10-28T16:31:41.442200+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7294526742482439429.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5bd9906c9fa0c1ea9bba3b737fcbfffd606e2eebb5e64671e7aad2bb471fa447"
         }
       }
     },
@@ -3942,6 +4500,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7294263796498025733",
           "originalSha256": "1d7457239e6f7acb2788bb83111c6fa9831b2f2c8c9a892f6c5b05ad1e265813",
           "verifiedAt": "2026-10-28T16:31:44.832821+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7294263796498025733.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "ac1c7159952f86907b28df60fe43ece386d891096ea7a8ae6644dbd254565375"
         }
       }
     },
@@ -3969,6 +4533,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7293781251381595397",
           "originalSha256": "82cf4a4ed9cebbb5dd1144f2dc9e5d9c979c6077d64defc7c36546d078f35bb4",
           "verifiedAt": "2026-10-28T16:31:47.392273+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7293781251381595397.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "d238d2e9221095d37e948d2fc5ebd44c3ba041d2518a5548297b9f79f3fa7c03"
         }
       }
     },
@@ -4050,6 +4620,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7291654313577811206",
           "originalSha256": "1b9c102d5c7251cd45b060468ac47cec7dbc1a666d2bc4c87714948de5f335de",
           "verifiedAt": "2026-10-28T16:31:56.557403+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7291654313577811206.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "576a9f3057e91277e25a85cff4a67b48364ddd4b45b73b056b1ac96ecb8e1ed7"
         }
       }
     },
@@ -4077,6 +4653,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7291231640443997445",
           "originalSha256": "4259398537bc3776bf60642190d119ccecd6a6a8947ccc11e990e6036921df6e",
           "verifiedAt": "2026-10-28T16:31:59.132330+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7291231640443997445.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "2f56ea56f4a56d86b576360c128214106cb2388eef051f46e8f64bd983dcf1f0"
         }
       }
     },
@@ -4104,6 +4686,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7290552046216908037",
           "originalSha256": "ecd78bdcc6d540f965d8740e9b654ff513ad8411f3f91caaa8488bf82d2eb6f3",
           "verifiedAt": "2026-10-28T16:32:01.680575+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7290552046216908037.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5bbe931e8576f30c3b529cc34cf1a34fac95ef771a530897d4e8150687e4f631"
         }
       }
     },
@@ -4131,6 +4719,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7290445807533182213",
           "originalSha256": "93441d25dc3481068b22cff682981892db1f34929e8b2378490e36295465b7f2",
           "verifiedAt": "2026-10-28T16:32:05.220727+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7290445807533182213.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "9dcf9a1ddb347092a3d72e0e923c33bcdb08ed499fb1e770d46ebc7f410f214b"
         }
       }
     },
@@ -4158,6 +4752,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7289841143708273926",
           "originalSha256": "1c9b25f16a7793387311cc50465d54143a4f6f7879bed91deb9b2dfaca5d6a6a",
           "verifiedAt": "2026-10-28T16:32:08.944870+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7289841143708273926.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "506b79c930c43ce1ef1cf7b0a044d7354515eb88b95dea4c4ff1a22f90f5b054"
         }
       }
     },
@@ -4185,6 +4785,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7289298153197571333",
           "originalSha256": "950a19942684aae1dcf2da97ea5f89de50496ab15116b6814d884be03329d366",
           "verifiedAt": "2026-10-28T16:32:11.884180+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7289298153197571333.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "d97ca2f85468096cd91daa21a0a0db9e1ff6eea75281c2688220a2f5d31cfbc0"
         }
       }
     },
@@ -4212,6 +4818,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7286421896378305797",
           "originalSha256": "07f695c4b065f776485d54f5e4f436376d25cd60e41e44e7e7e0ee1572d6a501",
           "verifiedAt": "2026-10-28T16:32:15.023332+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7286421896378305797.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "d2e8a97484a4912f4b0f62aa3aeef1e506c827ff3e5458b1a4941544da0c4f12"
         }
       }
     },
@@ -4239,6 +4851,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7285710610061561093",
           "originalSha256": "17ee8db780f830e2d291b6e20b09351399a254dc0569fd3a9acfaa471f82e582",
           "verifiedAt": "2026-10-28T16:32:17.742204+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7285710610061561093.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "cc4d80aa2f43c13b4f312ab40d1e258fab6da5346afda93504533ab53a6b4f4b"
         }
       }
     },
@@ -4266,6 +4884,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7283807967340662022",
           "originalSha256": "ba379aab55e1612a637ea188bb9eda104f3b7dc7f19a96f330d379ba6ba7b06c",
           "verifiedAt": "2026-10-28T16:32:20.501549+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7283807967340662022.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5a07e46b25b1312f799468a826912363b6fe0e118492c365cf615f5e49295d91"
         }
       }
     },
@@ -4293,6 +4917,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7283782329477156101",
           "originalSha256": "5893de369f852c4806174a020dbdac5cb5f213e49259acab3658a42e96b62229",
           "verifiedAt": "2026-10-28T16:32:23.554675+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7283782329477156101.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "8154b82d2c3b06c4d6026dc89163cc65bf975b1e46412ec2e022954b7222adda"
         }
       }
     },
@@ -4320,6 +4950,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7283071818070560006",
           "originalSha256": "e9a195914e6c4568e447316e404a3f4b3fe5a62f8c2c453471d70fade8fe49c0",
           "verifiedAt": "2026-10-28T16:32:27.423564+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7283071818070560006.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "2ae00706cd7d09b117d0dc7fe3ccfc319c8a33b10234b5b0282ad1643bcb4964"
         }
       }
     },
@@ -4374,6 +5010,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7282509588551814405",
           "originalSha256": "221114f77f817f7e8fdb62fcf95bf227c99a1b0c4325ea3402b107604905162e",
           "verifiedAt": "2026-10-28T16:32:32.830104+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7282509588551814405.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "b872e787ada835a9410fdedd19305cf819a799427c631b6d14d93a6ce8d6b7bc"
         }
       }
     },
@@ -4401,6 +5043,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7282386603597761798",
           "originalSha256": "e80bd0b53954280888c3b7466e12ee3da1149ccbb70388486bf6c7a9e08d6735",
           "verifiedAt": "2026-10-28T16:32:35.785419+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7282386603597761798.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "d78ae0eae9f35e89ce692db826ca5198188aaaca22e4f5681b30b83edaea693a"
         }
       }
     },
@@ -4428,6 +5076,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7282138400965135622",
           "originalSha256": "933624284665c7429ff2c46262a2e87778d9571f557fb5746753dad240aa5fb1",
           "verifiedAt": "2026-10-28T16:32:38.620444+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7282138400965135622.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "6e1f86a8d314860d9c98d96162860550a0c88140b06c3a431064625dd8ac58e8"
         }
       }
     },
@@ -4455,6 +5109,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7280212751216102661",
           "originalSha256": "86b48fef6c4f9f919cbd20e2e580a1e007b0fe4fcce31d90fb5306de0cd9eadb",
           "verifiedAt": "2026-10-28T16:32:41.246238+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7280212751216102661.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "b4cdfec4f5962e9e8aa82868d16d0b26b85eaa0f0507a059a1cdb8dbfd910b37"
         }
       }
     },
@@ -4538,6 +5198,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7279116379431734533",
           "originalSha256": "543309c3ed91c4332c4c4bd469a05fc0120171d3713bda321958d08051ff234b",
           "verifiedAt": "2026-10-28T16:32:52.338982+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7279116379431734533.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "6e89e5f939ef05801b2162082a989f631e4b5303bbf746a0d4126f20b6eb6eac"
         }
       }
     },
@@ -4565,6 +5231,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7278754765650005254",
           "originalSha256": "3708ba4c92ef36003681c1bc4b09426a97187c62114dfe428c8995a4025e033c",
           "verifiedAt": "2026-10-28T16:32:56.508981+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7278754765650005254.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "a85c9f057dea9940382b8a61a0f0cf80dcc96174c503d25450371b52aba07011"
         }
       }
     },
@@ -4592,6 +5264,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7278383617213091078",
           "originalSha256": "14887a77cddc6489295d1682eabe1334e75c3aeeff55641a2a74e3bd55d1e01e",
           "verifiedAt": "2026-10-28T16:32:59.571281+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7278383617213091078.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "fd2654e588a7baba7e26e3980db99a7557d26533953c48bc0be4f4ccda02efb9"
         }
       }
     },
@@ -4619,6 +5297,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7278080129090211077",
           "originalSha256": "015a84cc9898ad423f313fca2d76c0097fd7d340e7c4ee86b27f8161efea4211",
           "verifiedAt": "2026-10-28T16:33:02.892692+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7278080129090211077.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "6bb37d74dd69a3452722c6aac9c9ca9d0f6dfa3cd5787193e68d62b8f8efc3d5"
         }
       }
     },
@@ -4646,6 +5330,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7277916903929105670",
           "originalSha256": "7075a9587b4000bce64a5714e361e1fd7da51ab099dc02574f48422acf49400a",
           "verifiedAt": "2026-10-28T16:33:05.604077+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7277916903929105670.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "a338416b8519bca276855efa82ef455b8ba0c7235c90947975726682872d4c96"
         }
       }
     },
@@ -4673,6 +5363,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7277856886064467206",
           "originalSha256": "fbcb8d1de0e5c970378dd5b3912fd38ee81cb0cfb9bc113eaa2d194654cfe269",
           "verifiedAt": "2026-10-28T16:33:09.583011+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7277856886064467206.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "7782bb6372a63444710c6632fbb62138d1df995d0894d11f9c9db8a183137467"
         }
       }
     },
@@ -4700,6 +5396,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7277581410892827909",
           "originalSha256": "9ed097387ba57fe06a108fd884c3098bd8df88550e8d7f4c95a5add1dee87f98",
           "verifiedAt": "2026-10-28T16:33:12.473655+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7277581410892827909.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "c4855235733d905b36d4f784bef956c86174fe7f63594e7a85455daad949cdf6"
         }
       }
     },
@@ -4727,6 +5429,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7274587600806104325",
           "originalSha256": "cc9ae405c9b28334111fafa3e7f7eb42054e8810b0f72234e1f6121501a2f138",
           "verifiedAt": "2026-10-28T16:33:15.335497+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7274587600806104325.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "2f66fe8555fa19f480e0bf4b323c8ad030d536e08c2852a250c7e6251492e4d6"
         }
       }
     },
@@ -4754,6 +5462,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7274326944777309445",
           "originalSha256": "e0ad7e3d3f036bb92f91113b0358c11e1586165c2f5963057cf323d714115188",
           "verifiedAt": "2026-10-28T16:33:18.010274+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7274326944777309445.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "105fd032acaaaaad8a58afcee9a731c575cee2bd6ee81c73d838e55674d80c48"
         }
       }
     },
@@ -4781,6 +5495,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7274310144316493061",
           "originalSha256": "a0f38922d8cd8f626d431bbe8069925961ba3f6048f0ec461bdd0ffec7c8a590",
           "verifiedAt": "2026-10-28T16:33:20.704596+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7274310144316493061.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "6870e13ce7dbdaa540440496ddc7a93734f3a825ba01743e0fc291ae0a96ea70"
         }
       }
     },
@@ -4808,6 +5528,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7274179990206336262",
           "originalSha256": "0b80cffda36850cd46040b304a4f2c15e0e69aa7fbac1b017e63f9fc1dc2d090",
           "verifiedAt": "2026-10-28T16:33:24.426789+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7274179990206336262.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "68a9c3aa2c4502035730258b66843a7510e31c6340420af184493941fc2db70b"
         }
       }
     },
@@ -4835,6 +5561,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7273085440528354565",
           "originalSha256": "594acfbcbdb8c8a93724e700cf42a560df36c48f0a8e7c78d5a549608d7df246",
           "verifiedAt": "2026-10-28T16:33:28.717223+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7273085440528354565.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "dfea2a400c232781838467ef901b6e3424f78fb0b1b2f864a1698d42374c22c5"
         }
       }
     },
@@ -4862,6 +5594,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7272256503631891718",
           "originalSha256": "48d582b07fa1ec5dcda2ba15522ce88fd85fe64565b9ce54a67c9507f07b39d6",
           "verifiedAt": "2026-10-28T16:33:31.563969+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7272256503631891718.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5625ae4bfcaffd6a86fff477a6c55e6611b4fdaf046dfbdf7886cf0d70ac031f"
         }
       }
     },
@@ -4889,6 +5627,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7271954591279795462",
           "originalSha256": "309311df1c920552f2e8ad5c689243d5fce4b61f24d8579562c537c7851d160e",
           "verifiedAt": "2026-10-28T16:33:34.156349+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7271954591279795462.webp",
+          "width": 357,
+          "height": 640,
+          "sha256": "62f1889b67a23948d4fe94e9c0d5ff0640e8089d1bddf243d9e25bcb213814b8"
         }
       }
     },
@@ -4916,6 +5660,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7258491981104418053",
           "originalSha256": "70c611794131b3238d156f14d537335943f406418d1cee0828c588767f422b27",
           "verifiedAt": "2026-10-28T16:33:38.309804+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7258491981104418053.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "dd397f6f92af10e6d8b9f80e2b1c7375f17189fd843646634fe8ae35d2c69282"
         }
       }
     },
@@ -4943,6 +5693,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7257909611783523589",
           "originalSha256": "184485a65f1b40c0aaa0a3b3df0d36e694a563da1c643d7200bb95e6782fd51f",
           "verifiedAt": "2026-10-28T16:33:41.122791+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7257909611783523589.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "ea83ee89eba6a99d2095ab10c355aa680046d96767606542fd84663e8b2cdaf9"
         }
       }
     },
@@ -4970,6 +5726,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7257839326220930310",
           "originalSha256": "2d2b92f4ea89befe6e474237602ec0fe63ea559222f14efff66115edfc659a03",
           "verifiedAt": "2026-10-28T16:33:44.393238+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7257839326220930310.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "441a8d687e6da7dfe10fd35a32cd6537630f177dc163ea1da3bce3170ebf57a4"
         }
       }
     },
@@ -4997,6 +5759,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7256051004691516678",
           "originalSha256": "e8ce1d020f7b4a182c7e8b4dc2cbcddb8a35a01f34d54dd5a255147e6a883dc1",
           "verifiedAt": "2026-10-28T16:33:47.288509+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7256051004691516678.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "2ad40850dd40f46b9bbdd76ff6ebe94f42c88067524180932bdce71372e8782b"
         }
       }
     },
@@ -5024,6 +5792,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7255345449601633541",
           "originalSha256": "fa19f5085cbd9ca77c76bc52efbf9edb88b6ed0a15792532c2504c4c7e9f7225",
           "verifiedAt": "2026-10-28T16:33:52.070868+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7255345449601633541.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "7598d17d8f0e836f1ff7eedb8a549420cd91e66775e4765fa848d27281ce0359"
         }
       }
     },
@@ -5051,6 +5825,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7254592131954740485",
           "originalSha256": "fc80b37f3275617a98bec46fd7df85ef4035269ab075f39539d08605fd3ac25a",
           "verifiedAt": "2026-10-28T16:33:55.068322+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7254592131954740485.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "177928abb669b0cce334872533fbde24e5ba72375d17813231a902084d4a7bdd"
         }
       }
     },
@@ -5078,6 +5858,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7254509195834166534",
           "originalSha256": "4622d09e7cc385ed63deb7aed00d4c34fc7e2fce50ffbdc1b9ab0bb71cf570ac",
           "verifiedAt": "2026-10-28T16:33:59.865059+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7254509195834166534.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "96a29d25daaf9f5d4ae9c4511013ebe4a2bdff28d7cd1d1658b2e5e9a2987f0f"
         }
       }
     },
@@ -5105,6 +5891,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7253898298602376454",
           "originalSha256": "93ebe7d2b6dd24032d858e58b9f2414eaef18dd5cba8d51a6bef58bc68c114cc",
           "verifiedAt": "2026-10-28T16:34:02.786990+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7253898298602376454.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "b74147956d80b87e5a5079b8bf6e1405baedcff0c1ce10970c98155a42047d3f"
         }
       }
     },
@@ -5132,6 +5924,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7253892443274300677",
           "originalSha256": "c6a5411eb172b48c7f77e0d707c9d1f86bee3a9360c0a68e9ad69d6de071d970",
           "verifiedAt": "2026-10-28T16:34:07.763067+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7253892443274300677.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "20f4f593ecfc10f8f3fda238bd090beef7a35423329ce05ee242820e875b0b6b"
         }
       }
     },
@@ -5159,6 +5957,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7253325195191012613",
           "originalSha256": "75986406f2774d86af451802c44b6724eb8e17d792a504906040d378f58975b7",
           "verifiedAt": "2026-10-28T16:34:11.055804+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7253325195191012613.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "85999db170056d155d2d77db1bb31aaca501bda6e0614705d5bea3ec2a242e57"
         }
       }
     },
@@ -5186,6 +5990,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7253186228160318725",
           "originalSha256": "791d68eb50182b84856c0197120fb4d5c1a3caa560ec7c34bc044efea763d64c",
           "verifiedAt": "2026-10-28T16:34:14.065710+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7253186228160318725.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "2e58b54b97eafc5befd279690f46699b63a25336ab3ed32c65c976c1bb2d94fd"
         }
       }
     },
@@ -5213,6 +6023,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7252751068961033478",
           "originalSha256": "f10598fcb6db7a498fb652bd04988ca3de5bcacec006d23b3efd45e667465fac",
           "verifiedAt": "2026-10-28T16:34:16.799288+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7252751068961033478.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5010c986fc0b839a4ae78079226419c5e5cdd2bdf90c8196c19d8df43e768c52"
         }
       }
     },
@@ -5240,6 +6056,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7251336000788647173",
           "originalSha256": "aa83bdcfbbea153af0f59bff1f3c9f3a1f3517f132a3dcaca7156ce480fbf931",
           "verifiedAt": "2026-10-28T16:34:21.066177+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7251336000788647173.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "b0f3a0b623acc39751034ae77fd31264049c28ffd125c17c47b50f1488747030"
         }
       }
     },
@@ -5267,6 +6089,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7251291686486232325",
           "originalSha256": "b1f053a5e418b09b02d435712a0f8efdbaff72dc3fa24364535918f7c45c1a35",
           "verifiedAt": "2026-10-28T16:34:24.516727+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7251291686486232325.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "cc2c25e32123a5e8fdb0b970c88c12a97dcaf66d1cc951f34821f1ee270b9ed1"
         }
       }
     },
@@ -5294,6 +6122,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7251286373964025093",
           "originalSha256": "01c7152f67d00f57ceabf0518f7bf1275cdc9c8d9b45325fb4df85f24dbc738a",
           "verifiedAt": "2026-10-28T16:34:28.836425+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7251286373964025093.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "d36236aea61b82c485211731d2ca2109e1baebdb0df0122a4b3246a5ef442f19"
         }
       }
     },
@@ -5321,6 +6155,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7249836039232097541",
           "originalSha256": "dbd411dfcd5a5614aa98b1c4401488e9764a558408fb08153b8f973e3aad68ec",
           "verifiedAt": "2026-10-28T16:34:31.351392+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7249836039232097541.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5e002f6accb60137b86c196d4314453e3cb56f8a22d2348b3b7208939ab8a050"
         }
       }
     },
@@ -5348,6 +6188,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7249356318039936262",
           "originalSha256": "d1fdafc69216ca4b58a3e7b102eedcdbbe26e9d57560a0feede9556e4ea79f72",
           "verifiedAt": "2026-10-28T16:34:35.916406+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7249356318039936262.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "6e20d4248b6fabf026b666b8b27f0ea224fd0170e726b74432e7f5fd35a9a154"
         }
       }
     },
@@ -5375,6 +6221,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7249351701981908230",
           "originalSha256": "f015ed03f931632ebaefa523076c0af0a5555bb75a7c42c07c3aa1871e0996fa",
           "verifiedAt": "2026-10-28T16:34:38.574020+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7249351701981908230.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "bc2c39422870aa4d3518539a6ed569269562c75af317f80ac5b46ff47482d995"
         }
       }
     },
@@ -5402,6 +6254,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7249339860048301318",
           "originalSha256": "7dfa61e60787516cf2ef025c3f495c8e72a8340d6696a12783cf9597edadf9e9",
           "verifiedAt": "2026-10-28T16:34:41.098131+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7249339860048301318.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "aca224b652d9b8f1564fe646962d5fc6f4caa37267e04fee6addf5b80f10b9c5"
         }
       }
     },
@@ -5429,6 +6287,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7249109901073550597",
           "originalSha256": "4c884a8fcbebb0f5974fc34b09f2577105b0469410b8a8c220b3441477a062c2",
           "verifiedAt": "2026-10-28T16:34:43.864517+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7249109901073550597.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "0b36c6a7ee6beabd1435319ad91de1a4e51de8b7d6aa1de78d44f1f5167bb5d9"
         }
       }
     },
@@ -5456,6 +6320,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7249025623753051398",
           "originalSha256": "6e12043e1ef3fc66f12d4090b03984ccab4a4ecaace710304262a316d79672cc",
           "verifiedAt": "2026-10-28T16:34:47.766334+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7249025623753051398.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "620c3a0a8cdefd0372ab04c6ca4d604157a832a94809d9ea2efbf8d70188962a"
         }
       }
     },
@@ -5483,6 +6353,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7248195864164977925",
           "originalSha256": "c2f50e71afe38db83e3e30dded88d9b9d2558d4defe0b0b9f581e57d59bd015f",
           "verifiedAt": "2026-10-28T16:34:50.954810+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7248195864164977925.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "b516defbed4a3de35c6668eecda3249f745601265b2c3a51bf5ae9aef427c439"
         }
       }
     },
@@ -5510,6 +6386,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7248164658257890566",
           "originalSha256": "7391d5b48eef135f288a46711e97253a2977c8ecef9cd9369a17960fa040e66f",
           "verifiedAt": "2026-10-28T16:34:53.875223+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7248164658257890566.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "5f7d1c2261fed27dbc5f6ef4ed8357c20bfd15d0d4a04b56518cd72089ca08f4"
         }
       }
     },
@@ -5537,6 +6419,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7247872541363047686",
           "originalSha256": "3b09593dabf9ae0ee49952274a707e39fba67a08c65f6a3d26eea3827ab73539",
           "verifiedAt": "2026-10-28T16:34:56.729220+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7247872541363047686.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "034331c3ac22568ce005be08bfb41d499504d346fabc697908a0ddd9440c7112"
         }
       }
     },
@@ -5564,6 +6452,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7247871564148985094",
           "originalSha256": "c7836f6a251bf8b6b9365c85c5a830fc5f90bfe03e962676f39efa20f513e68b",
           "verifiedAt": "2026-10-28T16:35:01.340176+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7247871564148985094.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "c528da58a2e675443a0708151bbebc684aa437359fbe4d8a5c124f5384352caf"
         }
       }
     },
@@ -5591,6 +6485,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7247543657467792646",
           "originalSha256": "f76e7c507b4591da963db1305425cefcbe7d3f09f83fe241cd8e50d53842678f",
           "verifiedAt": "2026-10-28T16:35:03.865530+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7247543657467792646.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "da6fd91bcad6acc68eceff163b2184ae727be7faf33aa0a07062b6fef9b38d9b"
         }
       }
     },
@@ -5618,6 +6518,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246895879657950469",
           "originalSha256": "097fddd5fcfd5833104d9bf373372bbf4e1c2c76bcca975e94ee84705d9648e0",
           "verifiedAt": "2026-10-28T16:35:06.548348+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246895879657950469.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "1711f35234f09eb4c688844d9fc03a573ce7849eab53fdbd9f511431a7983cb2"
         }
       }
     },
@@ -5645,6 +6551,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246876055355821318",
           "originalSha256": "59c3f2431c9a72df2bf59af7caf9461ee1589ade3bac13ad1d15e9b9e7413211",
           "verifiedAt": "2026-10-28T16:35:10.827463+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246876055355821318.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "54681fc02da8b366480d6835f61a7ad5c7e0d8bc91efde00fdb6720ee46bf7ff"
         }
       }
     },
@@ -5672,6 +6584,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246875567423851781",
           "originalSha256": "573966755d0681d80952a1d43b67d86a0845521d82fef6b96df465103e2d3dd0",
           "verifiedAt": "2026-10-28T16:35:13.511061+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246875567423851781.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "a3b3eef94513fed1220885cdbb06eaf928960704ccc0119a1d4118e149a5faa2"
         }
       }
     },
@@ -5699,6 +6617,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246864644445424901",
           "originalSha256": "931f06f48d7e1a07886cba450c73ea5fbcade14bc653b4b29483c2d7d769c2d9",
           "verifiedAt": "2026-10-28T16:35:16.327441+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246864644445424901.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "9e2d981ffd9793ad91aabbd66e71a788c2cc2b4f22fd9162749726aa3520a774"
         }
       }
     },
@@ -5726,6 +6650,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246860914312482053",
           "originalSha256": "751659a828585cc90189d69f7d58ac2ea1e1e82dd43a14330b569a2c36616fdb",
           "verifiedAt": "2026-10-28T16:35:19.316608+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246860914312482053.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "e7869609cc788a2cb779457a339bb8c1130a175cbc7ee29c9413725efba92f69"
         }
       }
     },
@@ -5753,6 +6683,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246859412952861958",
           "originalSha256": "717ddd6c849d84532c37f81516cfe2bbd7a45560f0dcd2ce00a8df41efbe4c65",
           "verifiedAt": "2026-10-28T16:35:22.572659+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246859412952861958.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "f7354a80a033004d007f01dc2c4e91f2c876932cb69d83a7e3db626a2bdf73f2"
         }
       }
     },
@@ -5780,6 +6716,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246858287960853766",
           "originalSha256": "0326d8c57842112553bf7d4251124f12492d541ec0908c9575a316ff6915672a",
           "verifiedAt": "2026-10-28T16:35:25.198296+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246858287960853766.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "64134593dbac6ae4f1547355ff8b706452f2f616002c12b8a0b5138788ee5120"
         }
       }
     },
@@ -5807,6 +6749,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246836622971374853",
           "originalSha256": "74c336c24480c55c292ac8ed368148890bc9f23f697d0388570800bb2686c53f",
           "verifiedAt": "2026-10-28T16:35:27.844314+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246836622971374853.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "30194096e40367fce15d81671160eac24080f2d96447a2f6dd7ff5bf75ea970c"
         }
       }
     },
@@ -5834,6 +6782,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246798425130290438",
           "originalSha256": "ff619351e24fa7e9b17c3d150f16e07ce52d30d5c89f4eb521f853b3ddf8af4f",
           "verifiedAt": "2026-10-28T16:35:30.550032+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246798425130290438.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "27a395cf697e3e6efa0489fdc16baaca3ff991bc6cf1e1f48cb973c05dff5988"
         }
       }
     },
@@ -5861,6 +6815,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246185888827395334",
           "originalSha256": "bacbd3a2f74b5079437a4d5507eddd1436a8e898a6846539b412c0368f936a45",
           "verifiedAt": "2026-10-28T16:35:33.182435+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246185888827395334.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "f984e3869167015a2f3d7b50c57833234a3f2347f6abd4bed793fed5adac2afb"
         }
       }
     },
@@ -5888,6 +6848,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246109739002645766",
           "originalSha256": "a8cdf399f05adbb598a9365720057f15aded71f5e3e8d73f37c49330af3deea5",
           "verifiedAt": "2026-10-28T16:35:35.908376+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246109739002645766.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "1674ad2dac6507d558691b790b82e123eab07722d4ade8c5fc932d837ec83fcc"
         }
       }
     },
@@ -5915,6 +6881,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246108038589959429",
           "originalSha256": "696d5ad5060ffe2ce866f06908f1b239c5ee026c959a84c7a163459c3bbddcdd",
           "verifiedAt": "2026-10-28T16:35:40.458287+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246108038589959429.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "fe91852eafbf824d536f76dc547b4f7dab91665c6ba69579ee84b6b13986c355"
         }
       }
     },
@@ -5942,6 +6914,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246106982757764358",
           "originalSha256": "361b24fa7cb6dbed1e6bdaa3d9c2d0560220c8a94c6d01032907be29fa2dd12c",
           "verifiedAt": "2026-10-28T16:35:43.358455+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246106982757764358.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "eae2d37a9c21c2ac84c936662825054f2e94bab6284084cebacdea184392b468"
         }
       }
     },
@@ -5969,6 +6947,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246105765549739270",
           "originalSha256": "42ae70b2e61be8c6e913211f4224ec16e121101b73befa3e31ec523931eb4f46",
           "verifiedAt": "2026-10-28T16:35:45.818845+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246105765549739270.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "24fc9043f4a4803106f265b8ba94eb639a3adb43496499fdcad64c206c1c5e1b"
         }
       }
     },
@@ -5996,6 +6980,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246105016463920389",
           "originalSha256": "48662879f77aa974c110f9e3e89200acb7936e77707f2dfa2d655147e0c75fd6",
           "verifiedAt": "2026-10-28T16:35:48.796258+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246105016463920389.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "65eeae674539794dc9076206c1b4cbfb689d5692e7da2f780c00ae4be5b83f03"
         }
       }
     },
@@ -6023,6 +7013,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246103181367774469",
           "originalSha256": "8cb04a11e98643f8195906a6056b83a25ad00ee267b3b646cb4b93a16e0df7a5",
           "verifiedAt": "2026-10-28T16:35:51.423845+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246103181367774469.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "0d00f50659996d656e63f2868ee805e63dcaa8dd43696da70460bce015d19534"
         }
       }
     },
@@ -6050,6 +7046,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246102177905773829",
           "originalSha256": "138d96c1b656a86cc097fa1a9e962fc953b5affd5ce294ed4e8ef7ec9244c33b",
           "verifiedAt": "2026-10-28T16:35:54.219199+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246102177905773829.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "cacbbd89352608573bb0b759dbdd4a4d2d8c996b49e06b1005b5ab5df55d82ac"
         }
       }
     },
@@ -6077,6 +7079,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246100566840069381",
           "originalSha256": "660a2f3e91bacaaeb08f4b9e0aff8ed848b61aa5dd43520fbd19479d778a777c",
           "verifiedAt": "2026-10-28T16:35:57.742091+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246100566840069381.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "3cbfb59cd5d87ffc74ab9e3d6f8d440ba1be35d799d14ba365a6e3d50e3aab35"
         }
       }
     },
@@ -6132,6 +7140,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7246012122193218821",
           "originalSha256": "8eff18ddd662ffb4aadd1961e3a5e9074fe036dfe1b0eaa9932292575e0184b2",
           "verifiedAt": "2026-10-28T16:36:04.152328+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7246012122193218821.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "819806b5b6a6a3a442e049dfa956bd0f224b862e7fc84c462a82fb62adcf9898"
         }
       }
     },
@@ -6159,6 +7173,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7245700672501402885",
           "originalSha256": "c332ba1b2da769b66e3917e6eb2c6f3240e39dc98b4042ad8a189f42fb200607",
           "verifiedAt": "2026-10-28T16:36:07.012312+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7245700672501402885.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "fa97418350d15364d0bff2b518370b7d13c35bb3c77dcff239cbbf797e0975d8"
         }
       }
     },
@@ -6186,6 +7206,12 @@
           "url": "https://www.tiktok.com/@truepilgrimm/video/7245694456735829254",
           "originalSha256": "0b78c7ecfe533e9daa3d026400cb197f0feff978f6ae45e81f9b6be4ccf2e609",
           "verifiedAt": "2026-10-28T16:36:10.441373+00:00"
+        },
+        "variant": {
+          "src": "assets/film-stills-640/7245694456735829254.webp",
+          "width": 360,
+          "height": 640,
+          "sha256": "a78eb84d16206388dbabfcb7e989f83b4eaaf474b08d1de0de30d36d1eb4232e"
         }
       }
     }
