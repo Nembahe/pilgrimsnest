@@ -5,8 +5,8 @@
     "spotify": "https://open.spotify.com/artist/38LF5CnSlrsLlRaau5VZmc",
     "youtube": "https://www.youtube.com/channel/UCEpubs9WKih7WW-9HYVdqyw"
   },
-  "linkSource": "Spotify album links read from the Spotify artist discography page on 2026-10-06. YouTube links supplied by Pilgrim on 2026-10-06. I AM Talking to you Spotify album and YouTube Topic watch links verified directly against official artist pages on 2026-11-20.",
-  "source": "Verified against the Apple Music artist page and the iTunes lookup API on 2026-10-05, re-verified 2026-10-09, with I AM Talking to you Spotify and YouTube links verified 2026-11-20. All 8 are live releases distributed by DistroKid; platformLinks() omits any platform without a URL rather than shipping a dead one.",
+  "linkSource": "Spotify album links read from the Spotify artist discography page on 2026-10-06. YouTube links supplied by Pilgrim on 2026-10-06. I AM Talking to you Spotify album and YouTube Topic watch links verified directly against official artist pages on 2026-11-20. Siya Groover Apple, Spotify and YouTube Topic links verified against the official artist pages on 2026-12-14.",
+  "source": "Verified against the Apple Music artist page and the iTunes lookup API on 2026-10-05, re-verified 2026-10-09, with I AM Talking to you Spotify and YouTube links verified 2026-11-20. All 9 are live releases distributed by DistroKid; platformLinks() omits any platform without a URL rather than shipping a dead one. Siya Groover (2026-11-27) verified against the iTunes lookup API on 2026-12-14; cover is the official release artwork, resized to 600x600.",
   "albumSource": "I AM verified against the iTunes lookup API on 2026-10-06: 18 tracks, durations in seconds as listed there.",
   "albums": [
     {
@@ -41,6 +41,15 @@
     }
   ],
   "releases": [
+    {
+      "title": "Siya Groover",
+      "released": "2026-11-27",
+      "appleId": "6841014102",
+      "appleUrl": "https://music.apple.com/album/siya-groover-single/6841014102",
+      "spotifyUrl": "https://open.spotify.com/album/1sRX955F1yIgiVEVjEWPDG",
+      "youtubeUrl": "https://www.youtube.com/watch?v=un9vpR-UolI&list=OLAK5uy_l9VbHuV-5rGwoqm23LottZTwYusU5Gvno",
+      "cover": "assets/covers/siya-groover.webp"
+    },
     {
       "title": "I AM Talking to you",
       "released": "2026-10-09",

@@ -395,11 +395,11 @@ assert.notEqual(baseSig,updatedSig);
         by_type={n['@type']:n for n in mus['@graph']}
         self.assertIn('MusicGroup',by_type)
         self.assertEqual(len(by_type['MusicAlbum']['track']),18)
-        self.assertEqual(len(by_type['ItemList']['itemListElement']),8)
+        self.assertEqual(len(by_type['ItemList']['itemListElement']),9)
         flm=parse_jsonld('films.html')
         self.assertEqual(flm['@context'],'https://schema.org')
         self.assertEqual(flm['@type'],'CollectionPage')
-        self.assertEqual(flm['mainEntity']['numberOfItems'],227)
+        self.assertEqual(flm['mainEntity']['numberOfItems'],228)
 
     def test_social_cards_favicons_and_italic_font(self):
         og=(root/'assets/og-card.jpg').read_bytes()

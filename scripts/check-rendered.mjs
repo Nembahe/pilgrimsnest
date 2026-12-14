@@ -282,7 +282,7 @@ try {
   assert(musChk.opened && musChk.bodyRole === 'region' && musChk.bodyLen > 500 && musChk.closedByForm && musChk.hashAfterClose === '', 'music.html: lyrics deep-link modal opens & form-close clears hash');
   assert(musChk.cspAfterForm.length === 0, 'music.html: 0 CSP violations on form[method=dialog] close', JSON.stringify(musChk.cspAfterForm));
   assert(musChk.artistFont.includes('Cinzel') && musChk.albumFont.includes('Cinzel') && musChk.italicLoaded, 'music.html: Cinzel display + Cormorant italic loaded');
-  assert(musChk.coversCount === 9 && musChk.covers600, 'music.html: all 9 local covers loaded at 600x600');
+  assert(musChk.coversCount === 10 && musChk.covers600, 'music.html: all 10 local covers loaded at 600x600');
 
   await call('Emulation.setScriptExecutionDisabled', { value: true }, sessionId);
   await call('Page.navigate', { url: `${base}/music.html` }, sessionId);
@@ -295,7 +295,7 @@ try {
     lyrics: document.querySelectorAll('a[data-lyrics]').length,
     loading: document.querySelectorAll('.release-loading').length,
   })`);
-  assert(musNoJs.featured && musNoJs.singles === 7 && musNoJs.tracks === 18 && musNoJs.lyrics === 8 && musNoJs.loading === 0, 'music.html JS-disabled: full static catalogue renders', JSON.stringify(musNoJs));
+  assert(musNoJs.featured && musNoJs.singles === 8 && musNoJs.tracks === 18 && musNoJs.lyrics === 8 && musNoJs.loading === 0, 'music.html JS-disabled: full static catalogue renders', JSON.stringify(musNoJs));
 
   // films.html discovery controls, year/account/search/reset, reduced-motion, delegated fallback
   await call('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] }, sessionId);
@@ -324,9 +324,9 @@ try {
     const fallbackDisplay = getComputedStyle(firstImg.closest('.film-still').querySelector('.film-still-fallback')).display;
     return { total: cards.length, urlFilteredCount: urlFiltered.length, urlAllMatch, searchVis, zeroVis, emptyVisible, afterResetVis, searchAfterReset, statusText, imgHidden: firstImg.hidden, fallbackDisplay };
   })()`);
-  assert(filmsChk.total === 227 && filmsChk.urlAllMatch, 'films.html: ?account=thetruegentile&year=2025 filters accurately', JSON.stringify(filmsChk));
+  assert(filmsChk.total === 228 && filmsChk.urlAllMatch, 'films.html: ?account=thetruegentile&year=2025 filters accurately', JSON.stringify(filmsChk));
   assert(filmsChk.searchVis >= 1 && filmsChk.searchVis < 10 && filmsChk.zeroVis === 0 && filmsChk.emptyVisible, 'films.html: search narrows matches & shows empty state on 0 hits');
-  assert(filmsChk.afterResetVis === 227 && filmsChk.searchAfterReset === '', 'films.html: reset restores all 227 cards & clears query');
+  assert(filmsChk.afterResetVis === 228 && filmsChk.searchAfterReset === '', 'films.html: reset restores all 228 cards & clears query');
   assert(filmsChk.statusText === '' && filmsChk.imgHidden && filmsChk.fallbackDisplay === 'grid', 'films.html: reduced motion silent & delegated error fallback shows grid');
 
   await navWait(sessionId, `${base}/404.html`, '/404.html');

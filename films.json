@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-11-20",
+  "verifiedAt": "2026-12-14",
   "verificationMethod": "Anonymous HTTPS video documents, without cookies or authentication; persisted metadata projection only",
   "selection": "Every public video post from both confirmed accounts as enumerated on 28 October 2026, plus posts verified earlier that do not appear in the public profile grid. Entries are appended and never removed. Photo posts and private posts excluded. Includes commentary and other videos, not only AI films.",
   "boundaryEvidence": {
@@ -17,6 +17,33 @@
     }
   },
   "videos": [
+    {
+      "owner": "thetruegentile",
+      "videoVerified": true,
+      "dateVerified": true,
+      "id": "7714668444116864308",
+      "publicAccessVerified": true,
+      "published": "2026-12-02T11:33:44+00:00",
+      "title": "The truth is stranger than strange fiction...",
+      "ownerVerified": true,
+      "url": "https://www.tiktok.com/@thetruegentile/video/7714668444116864308",
+      "handle": "thetruegentile",
+      "duration": 84,
+      "still": {
+        "src": "assets/film-stills/7714668444116864308.webp",
+        "width": 360,
+        "height": 640,
+        "alt": "Seen through a stone archway beside a tattered banner, streaks of fire rain from a dusk sky onto a terracotta-roofed old city and its river bridge.",
+        "sha256": "9bc034e1498b9f24161f47b00fb155b4d9aa18d1bf0d2821a6cabd27fc876417",
+        "source": {
+          "type": "public-video-cover",
+          "videoId": "7714668444116864308",
+          "url": "https://www.tiktok.com/@thetruegentile/video/7714668444116864308",
+          "originalSha256": "0f84c209a9da98f8101954c2546fb4990d088ed3cfb0664e496fef912da1bb6c",
+          "verifiedAt": "2026-12-14T13:29:07.917352+00:00"
+        }
+      }
+    },
     {
       "owner": "thetruegentile",
       "videoVerified": true,
